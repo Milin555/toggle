@@ -11,15 +11,15 @@ function App() {
       document.body.classList.remove('dark-theme');
     }
   }, [isOn]);
-
+     const check = isOn ? 'on' : 'off';
   return (
     <div className="container">
       <div 
-        className={`toggle-switch ${isOn ? 'on' : 'off'}`} 
+        className={`toggle-switch ${check}`} 
         onClick={() => setIsOn(!isOn)}
       >
         <div className="knob">
-          <span>{isOn ? 'ON' : 'OFF'}</span>
+          <span>{check}</span>
         </div>
       </div>
     </div>
